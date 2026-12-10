@@ -1,0 +1,1 @@
+printf '# Terraform Practice\n\nCreates an Ubuntu EC2 server on AWS using code.\n\nCommands: terraform init, plan, apply, destroy\n\nProblem solved: "no such host" in WSL was a DNS failure, fixed by using public nameservers.\n' > README.md
